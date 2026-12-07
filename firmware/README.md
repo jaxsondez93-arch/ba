@@ -21,3 +21,29 @@ For an editable MakeCode version with a synthesized melody, see the [project REA
 On Linux, install Zig 0.13, Python 3, the LZ4 shared library, curl, and FFmpeg with ffprobe. Run `bash build.sh verify`. The build downloads and checksums the source clip, encodes it, cross-compiles the player, and checks the resulting Intel HEX and the media decoders. `build/media.json` records the actual payload sizes and render mode; `build/preview.png` shows four frames rendered by the firmware's display code on the host. These checks do not exercise the physical speaker or screen.
 
 Source clip: [Bad Apple!! encode mirrored by bad-apple-lab](https://github.com/bad-apple-lab/Bad-Apple/blob/main/badapple.mp4). Shield interface: [Microsoft’s micro:bit Arcade Shield specification](https://github.com/microsoft/pxt-arcade-hardware-designs/tree/master/microbit-shield).
+
+
+
+> Open this page at [https://jaxsondez93-arch.github.io/ba/](https://jaxsondez93-arch.github.io/ba/)
+
+## Use as Extension
+
+This repository can be added as an **extension** in MakeCode.
+
+* open [https://makecode.microbit.org/](https://makecode.microbit.org/)
+* click on **New Project**
+* click on **Extensions** under the gearwheel menu
+* search for **https://github.com/jaxsondez93-arch/ba/firmware** and import
+
+## Edit this project
+
+To edit this repository in MakeCode.
+
+* open [https://makecode.microbit.org/](https://makecode.microbit.org/)
+* click on **Import** then click on **Import URL**
+* paste **https://github.com/jaxsondez93-arch/ba/firmware** and click import
+
+#### Metadata (used for search, rendering)
+
+* for PXT/microbit
+<script src="https://makecode.com/gh-pages-embed.js"></script><script>makeCodeRender("{{ site.makecode.home_url }}", "{{ site.github.owner_name }}/{{ site.github.repository_name }}");</script>
