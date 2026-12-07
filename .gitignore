@@ -10,3 +10,6 @@ _site
 *.tgz
 .header.json
 .simstate.json
+__pycache__/
+firmware/build/
+firmware/bad-apple-microbit-v2-retro-arcade.hex

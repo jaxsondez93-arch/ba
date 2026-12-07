@@ -9,6 +9,8 @@
     },
     "files": [
         "main.blocks",
+        "media.ts",
+        "player.ts",
         "main.ts",
         "README.md",
         "main.py"
